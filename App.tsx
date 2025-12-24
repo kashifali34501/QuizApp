@@ -1,20 +1,36 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { NavigationContainer } from '@react-navigation/native';
+import { createStackNavigator } from '@react-navigation/stack';
 
+import QuizApp from './src/QuizApp';
+import Playground from './src/Playground';
+
+export type RootStackParamList = {
+  QuizApp: undefined;
+  Playground: { category: string }; 
+};
+
+const Stack = createStackNavigator<RootStackParamList>();
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <NavigationContainer>
+      <Stack.Navigator initialRouteName='QuizApp'>
+        <Stack.Screen
+          name='QuizApp'
+          component={QuizApp}
+          options={{
+            title: "Home"
+          }}
+        />
+        <Stack.Screen
+          name='Playground'
+          component={Playground}
+          options={{
+            title: "Playground"
+          }}
+        />
+      </Stack.Navigator>
+    </NavigationContainer>
+
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});

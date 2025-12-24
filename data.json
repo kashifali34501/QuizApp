@@ -1,0 +1,642 @@
+[
+    {
+        "question": "What is H2O called?",
+        "option1": "Oxygen",
+        "option2": "Water",
+        "option3": "Hydrogen",
+        "option4": "Salt",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Which planet is red?",
+        "option1": "Earth",
+        "option2": "Mars",
+        "option3": "Jupiter",
+        "option4": "Venus",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Which organ pumps blood?",
+        "option1": "Brain",
+        "option2": "Lungs",
+        "option3": "Heart",
+        "option4": "Kidney",
+        "correctOption": 3,
+        "category": "science",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Gas plants absorb?",
+        "option1": "Oxygen",
+        "option2": "Carbon Dioxide",
+        "option3": "Nitrogen",
+        "option4": "Hydrogen",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Hardest substance?",
+        "option1": "Iron",
+        "option2": "Gold",
+        "option3": "Diamond",
+        "option4": "Silver",
+        "correctOption": 3,
+        "category": "science",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Vitamin from sunlight?",
+        "option1": "A",
+        "option2": "B",
+        "option3": "C",
+        "option4": "D",
+        "correctOption": 4,
+        "category": "science",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Unit of force?",
+        "option1": "Watt",
+        "option2": "Newton",
+        "option3": "Joule",
+        "option4": "Ampere",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Blood fighting cells?",
+        "option1": "RBC",
+        "option2": "WBC",
+        "option3": "Platelets",
+        "option4": "Plasma",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Discovered gravity?",
+        "option1": "Einstein",
+        "option2": "Newton",
+        "option3": "Tesla",
+        "option4": "Galileo",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Planet with rings?",
+        "option1": "Mars",
+        "option2": "Earth",
+        "option3": "Saturn",
+        "option4": "Venus",
+        "correctOption": 3,
+        "category": "science",
+        "difficulty": "medium"
+    },
+    {
+        "question": "DNA stands for?",
+        "option1": "Digital Network",
+        "option2": "Deoxyribonucleic Acid",
+        "option3": "Data Node Array",
+        "option4": "Dynamic Number",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Speed of light?",
+        "option1": "150k km/s",
+        "option2": "200k km/s",
+        "option3": "300k km/s",
+        "option4": "500k km/s",
+        "correctOption": 3,
+        "category": "science",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Atomic no of Hydrogen?",
+        "option1": "0",
+        "option2": "1",
+        "option3": "2",
+        "option4": "3",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Largest planet?",
+        "option1": "Earth",
+        "option2": "Mars",
+        "option3": "Jupiter",
+        "option4": "Saturn",
+        "correctOption": 3,
+        "category": "science",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Gas for breathing?",
+        "option1": "CO2",
+        "option2": "Oxygen",
+        "option3": "Nitrogen",
+        "option4": "Helium",
+        "correctOption": 2,
+        "category": "science",
+        "difficulty": "hard"
+    },
+    {
+        "question": "CPU full form?",
+        "option1": "Central Processing Unit",
+        "option2": "Computer Power Unit",
+        "option3": "Control Panel Unit",
+        "option4": "Central Program Unit",
+        "correctOption": 1,
+        "category": "technology",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Runs in browser?",
+        "option1": "Python",
+        "option2": "Java",
+        "option3": "JS",
+        "option4": "C++",
+        "correctOption": 3,
+        "category": "technology",
+        "difficulty": "easy"
+    },
+    {
+        "question": "HTML stands for?",
+        "option1": "HyperText Markup Language",
+        "option2": "HighText Machine",
+        "option3": "Hyper Tool ML",
+        "option4": "Home Tool ML",
+        "correctOption": 1,
+        "category": "technology",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Android owner?",
+        "option1": "Apple",
+        "option2": "Google",
+        "option3": "Samsung",
+        "option4": "Microsoft",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "easy"
+    },
+    {
+        "question": "RAM is?",
+        "option1": "Storage",
+        "option2": "Temporary Memory",
+        "option3": "CPU",
+        "option4": "Disk",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Open source OS?",
+        "option1": "Windows",
+        "option2": "Mac",
+        "option3": "Linux",
+        "option4": "iOS",
+        "correctOption": 3,
+        "category": "technology",
+        "difficulty": "easy"
+    },
+    {
+        "question": "HTTP stands for?",
+        "option1": "Hyper Transfer",
+        "option2": "HyperText Transfer Protocol",
+        "option3": "High Text Tool",
+        "option4": "Home Tool",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "medium"
+    },
+    {
+        "question": "NoSQL DB?",
+        "option1": "MySQL",
+        "option2": "Postgres",
+        "option3": "MongoDB",
+        "option4": "Oracle",
+        "correctOption": 3,
+        "category": "technology",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Git used for?",
+        "option1": "Design",
+        "option2": "Version Control",
+        "option3": "Testing",
+        "option4": "Hosting",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "medium"
+    },
+    {
+        "question": "React Native used for?",
+        "option1": "Web",
+        "option2": "Desktop",
+        "option3": "Mobile",
+        "option4": "AI",
+        "correctOption": 3,
+        "category": "technology",
+        "difficulty": "medium"
+    },
+    {
+        "question": "API full form?",
+        "option1": "App Programming Interface",
+        "option2": "Application Programming Interface",
+        "option3": "Advanced Program Input",
+        "option4": "Auto Process Interface",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "medium"
+    },
+    {
+        "question": "JS created in?",
+        "option1": "1990",
+        "option2": "1995",
+        "option3": "2000",
+        "option4": "2005",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "hard"
+    },
+    {
+        "question": "React created by?",
+        "option1": "Google",
+        "option2": "Microsoft",
+        "option3": "Facebook",
+        "option4": "Amazon",
+        "correctOption": 3,
+        "category": "technology",
+        "difficulty": "hard"
+    },
+    {
+        "question": "LIFO structure?",
+        "option1": "Queue",
+        "option2": "Stack",
+        "option3": "Tree",
+        "option4": "Graph",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Big O used for?",
+        "option1": "Memory",
+        "option2": "Time Complexity",
+        "option3": "Design",
+        "option4": "Network",
+        "correctOption": 2,
+        "category": "technology",
+        "difficulty": "hard"
+    },
+    {
+        "question": "Capital of France?",
+        "option1": "Berlin",
+        "option2": "Paris",
+        "option3": "Rome",
+        "option4": "Madrid",
+        "correctOption": 2,
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Largest continent?",
+        "option1": "Africa",
+        "option2": "Europe",
+        "option3": "Asia",
+        "option4": "Australia",
+        "correctOption": 3,
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Longest river?",
+        "option1": "Amazon",
+        "option2": "Nile",
+        "option3": "Yangtze",
+        "option4": "Mississippi",
+        "correctOption": 2,
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Highest mountain?",
+        "option1": "K2",
+        "option2": "Everest",
+        "option3": "Nanga Parbat",
+        "option4": "Fuji",
+        "correctOption": 2,
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Total continents?",
+        "option1": "5",
+        "option2": "6",
+        "option3": "7",
+        "option4": "8",
+        "correctOption": 3,
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Capital of Japan?",
+        "option1": "Seoul",
+        "option2": "Tokyo",
+        "option3": "Beijing",
+        "option4": "Bangkok",
+        "correctOption": 2,
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Largest ocean?",
+        "option1": "Atlantic",
+        "option2": "Indian",
+        "option3": "Pacific",
+        "option4": "Arctic",
+        "correctOption": 3,
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Mount Everest country?",
+        "option1": "India",
+        "option2": "China",
+        "option3": "Nepal",
+        "option4": "Bhutan",
+        "correctOption": 3,
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Smallest continent?",
+        "option1": "Europe",
+        "option2": "Australia",
+        "option3": "Antarctica",
+        "option4": "Africa",
+        "correctOption": 2,
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Coldest continent?",
+        "option1": "Asia",
+        "option2": "Europe",
+        "option3": "Antarctica",
+        "option4": "Australia",
+        "correctOption": 3,
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "question": "First US President?",
+        "option1": "Lincoln",
+        "option2": "Washington",
+        "option3": "Adams",
+        "option4": "Jefferson",
+        "correctOption": 2,
+        "category": "history",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Discovered America?",
+        "option1": "Columbus",
+        "option2": "Vasco",
+        "option3": "Magellan",
+        "option4": "Polo",
+        "correctOption": 1,
+        "category": "history",
+        "difficulty": "easy"
+    },
+    {
+        "question": "WW2 ended?",
+        "option1": "1942",
+        "option2": "1945",
+        "option3": "1950",
+        "option4": "1939",
+        "correctOption": 2,
+        "category": "history",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Built Taj Mahal?",
+        "option1": "Akbar",
+        "option2": "Shah Jahan",
+        "option3": "Babur",
+        "option4": "Aurangzeb",
+        "correctOption": 2,
+        "category": "history",
+        "difficulty": "easy"
+    },
+    {
+        "question": "First man on moon?",
+        "option1": "Aldrin",
+        "option2": "Gagarin",
+        "option3": "Armstrong",
+        "option4": "Collins",
+        "correctOption": 3,
+        "category": "history",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Founder of Pakistan?",
+        "option1": "Iqbal",
+        "option2": "Liaquat",
+        "option3": "Jinnah",
+        "option4": "Sir Syed",
+        "correctOption": 3,
+        "category": "history",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Berlin wall fell?",
+        "option1": "1980",
+        "option2": "1985",
+        "option3": "1989",
+        "option4": "1991",
+        "correctOption": 3,
+        "category": "history",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Roman ruler?",
+        "option1": "Caesar",
+        "option2": "Napoleon",
+        "option3": "Hitler",
+        "option4": "Alexander",
+        "correctOption": 1,
+        "category": "history",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Cricket players per team?",
+        "option1": "9",
+        "option2": "10",
+        "option3": "11",
+        "option4": "12",
+        "correctOption": 3,
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Football team size?",
+        "option1": "9",
+        "option2": "10",
+        "option3": "11",
+        "option4": "12",
+        "correctOption": 3,
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Fastest man?",
+        "option1": "Bolt",
+        "option2": "Gay",
+        "option3": "Lewis",
+        "option4": "Blake",
+        "correctOption": 1,
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Olympics held every?",
+        "option1": "2 years",
+        "option2": "3 years",
+        "option3": "4 years",
+        "option4": "5 years",
+        "correctOption": 3,
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "question": "FIFA 2018 winner?",
+        "option1": "Brazil",
+        "option2": "France",
+        "option3": "Germany",
+        "option4": "Argentina",
+        "correctOption": 2,
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Tennis Grand Slams?",
+        "option1": "2",
+        "option2": "3",
+        "option3": "4",
+        "option4": "5",
+        "correctOption": 3,
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Cricket World Cup 2019 winner?",
+        "option1": "India",
+        "option2": "England",
+        "option3": "Australia",
+        "option4": "NZ",
+        "correctOption": 2,
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Hockey national game of Pakistan?",
+        "option1": "Cricket",
+        "option2": "Football",
+        "option3": "Hockey",
+        "option4": "Squash",
+        "correctOption": 3,
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Leap year days?",
+        "option1": "365",
+        "option2": "366",
+        "option3": "364",
+        "option4": "367",
+        "correctOption": 2,
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Red + White?",
+        "option1": "Pink",
+        "option2": "Purple",
+        "option3": "Orange",
+        "option4": "Brown",
+        "correctOption": 1,
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Man best friend?",
+        "option1": "Cat",
+        "option2": "Horse",
+        "option3": "Dog",
+        "option4": "Cow",
+        "correctOption": 3,
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "question": "7 days make?",
+        "option1": "Month",
+        "option2": "Week",
+        "option3": "Year",
+        "option4": "Hour",
+        "correctOption": 2,
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "question": "Largest animal?",
+        "option1": "Elephant",
+        "option2": "Blue Whale",
+        "option3": "Shark",
+        "option4": "Giraffe",
+        "correctOption": 2,
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Currency of Japan?",
+        "option1": "Dollar",
+        "option2": "Won",
+        "option3": "Yen",
+        "option4": "Euro",
+        "correctOption": 3,
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Sun rises in?",
+        "option1": "West",
+        "option2": "North",
+        "option3": "East",
+        "option4": "South",
+        "correctOption": 3,
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "question": "Opposite of hot?",
+        "option1": "Warm",
+        "option2": "Cold",
+        "option3": "Cool",
+        "option4": "Dry",
+        "correctOption": 2,
+        "category": "general",
+        "difficulty": "medium"
+    }
+]
