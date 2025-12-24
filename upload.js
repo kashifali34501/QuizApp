@@ -1,5 +1,5 @@
 var admin = require("firebase-admin");
-
+//Please press firebase overview and press user&Permissions and download the key to change the name with serviceAccountKey.json
 var serviceAccount = require("./serviceAccountKey.json");
 
 admin.initializeApp({
